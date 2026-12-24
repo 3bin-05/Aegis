@@ -1,0 +1,11 @@
+# AEGIS Static Domain Allowlist
+#
+# This file is intentionally empty.
+# Per the zero-hardcoding policy, no domain names are allowlisted statically.
+# Every URL is evaluated dynamically by:
+#   1. ML model (XGBoost / CatBoost)
+#   2. Live RDAP/WHOIS domain telemetry
+#   3. DuckDuckGo web-search verification
+#   4. Ollama LLM adjudicator (qwen3:4b-instruct)
+#
+# Do NOT add domain names here.

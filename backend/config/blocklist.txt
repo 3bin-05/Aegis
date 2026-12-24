@@ -1,0 +1,6 @@
+# AEGIS Local Threat Blocklist
+#
+# Intentionally empty by default under the zero-hardcoding policy.
+# Malicious domains are identified dynamically using ML classification,
+# VirusTotal, Google Safe Browsing, RDAP/WHOIS age/registrar signals,
+# DuckDuckGo live web search, and Ollama LLM adjudication.

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firebase credentials
+firebase-service-account.json
+
+# Local AI runtime data
+.ollama/
+
+# Temporary files
+tmp/
+temp/
+
+# Original ML source repository/reference
+ml_source/
